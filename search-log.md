@@ -51,3 +51,35 @@ Target: 25-30 total sources by end of Wednesday.
 No new reading. See synthesis.md.
 
 ## Day 10 (Fri) — Write guidelines.md, publish to GitHub
+
+
+## Platform inventory pass (29 Nov 2026)
+Goal: map infrastructures that can run and benchmark AI models, life-science specific or usable for life sciences.
+
+Query | Added to table | Notes
+---|---|---
+MedPerf federated benchmarking medical AI | #2 | Model-to-data reference
+Codabench code submission containers | #3 | General-purpose host
+grand-challenge.org algorithm container submission | #4 | Euro-BioImaging node
+Synapse DREAM model-to-data docker | #5 | |
+OpenProblems single-cell benchmarking | #6 | |
+Omnibenchmark continuous benchmarking | #7 | Has comparison table vs OpenEBench (Table S3)
+CZI virtual cells benchmarking | #8 | |
+MedHELM holistic evaluation medical LLMs | #9 | |
+Inspect AI evaluation framework | #10 | General-AI engine
+Hugging Face Open Medical-LLM Leaderboard | #11 | |
+BioML-bench / LAB-Bench agents biology | #12, #13 | Agentic evaluation
+Polaris drug discovery benchmarking | #14 | |
+Therapeutics Data Commons TDC-2 | #15 | |
+ProteinGym leaderboard | #16 | |
+Arc Virtual Cell Challenge | #17 | Metric-gaming case
+OpenADMET blind challenge Polaris | #18 | |
+conscience.ca/beacon (provided by Karla) | #19 | |
+CAMEO continuous automated model evaluation | #20 | |
+CAGI critical assessment genome interpretation | #21 | |
+CAMI metagenome interpretation | #22 | |
+AI4EOSC deploy evaluate AI models EOSC | #23 | Execution layer
+OpenML benchmarking suites | #24 | |
+EuroHPC AI Factories model evaluation | #25 | Gap evidence
+
+Still to search: Kaggle, HELM (general), MLCommons/MLPerf, Dynabench, EvalAI, CASP, Hugging Face Open LLM Leaderboard, BioCroissant/Croissant, FeTS/MONAI, scFoundation benchmark studies, OpenEBench itself (rows 26-30 left free).
